@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Maharshi Patel</h1>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=maharshi29&label=Profile%20views&color=0e75b6&style=flat" alt="maharshi29" /> </p>
 
-- 🌱 I’m currently learning **DSA**
+- 🌱 I’m currently learning **Machine learning**
 
 <p align="left">
 </p>
